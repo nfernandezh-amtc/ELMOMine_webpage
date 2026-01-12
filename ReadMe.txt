@@ -1,0 +1,3 @@
+- El sitio web se basa en el template gratuito Namari (https://onepagelove.com/namari)
+- Es un sitio simple, sin bases de datos, ni backend, basado en html y CSS
+- Si bien se modificaron los ID en html, en CSS se dejó todo tal cual, de manera de no "romper" las secciones
